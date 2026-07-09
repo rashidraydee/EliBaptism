@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baptism Invitation</title>
+    <style>
+        :root {
+            --bg-color: #fcfbfa;
+            --text-color: #2c3e50;
+            --accent-color: #90a4ae;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', Helvetica, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('WEBbg.jpg');
+            background-color: var(--bg-color);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            margin-bottom: 60px;
+        }
+
+        h1 {
+            font-family: var(--font-serif);
+            font-size: 5rem;
+            font-weight: 400;
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: #1a365d;
+            font-size: 2.5rem;
+            margin-top: 0;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin-bottom: 60px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .video-container video, .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .details {
+            margin-bottom: 60px;
+        }
+
+        .details h2 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .details p {
+            font-size: 1.1rem;
+            margin: 8px 0;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e0e0e0;
+            margin: 40px auto;
+            width: 50%;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 60px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: fill;
+            filter: grayscale(20%);
+            transition: filter 0.3s ease;
+        }
+
+        .gallery img:hover {
+            filter: grayscale(0%);
+        }
+
+        .rsvp-btn {
+            display: inline-block;
+            background-color: var(--text-color);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 40px;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: background-color 0.3s;
+        }
+
+        .rsvp-btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        footer {
+            margin-top: 80px;
+            font-size: 0.8rem;
+            color: #000000;
+            letter-spacing: 1px;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <p class="subtitle">The Holy Baptism of</p>
+            <h1>Eli</h1>
+        </header>
+
+        <div class="video-container">
+            <video controls poster="vid poster.jpg">
+                <source src="Elivid.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <section class="details">
+            <h2>The Ceremony</h2>
+            <p><strong>2026</strong></p>
+            <p>at 11:00 in the morning</p>
+            
+            <hr>
+            
+            <p><strong>Chapel</strong></p>
+            <p>San Miguel, Iloilo</p>
+            
+            <hr>
+            
+            <p>Reception to follow at </p>
+        </section>
+
+        <div class="gallery">
+            <img src="elifampic.jpeg" alt="Baby Photo 1">
+        </div>
+
+        <section>
+            <p style="margin-bottom: 25px; font-style: italic;">Kindly reply by July 15th</p>
+            <a href="mailto:rashidraym@gmail.com?subject=RSVP:%20Eli's%20Baptism&body=Hi%20Rashid,%20I%20would%20love%20to%20attend!%20Number%20of%20guests:%20" class="rsvp-btn">RSVP via Email</a>
+        </section>
+
+        <footer>
+            <p>WE LOOK FORWARD TO CELEBRATING WITH YOU ❤️</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
